@@ -1,0 +1,41 @@
+.user-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  list-style: none;
+  padding: 18px;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+.card:nth-child(2n) {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+
+.card:nth-child(3n) {
+  background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+.card:nth-child(4n) {
+  background: linear-gradient(135deg, #e65c00, #f9d423);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.card li {
+  margin-bottom: 10px;
+}
+
+.category {
+  font-weight: bold;
+  color: rgba(255,255,255,0.9);
+}
